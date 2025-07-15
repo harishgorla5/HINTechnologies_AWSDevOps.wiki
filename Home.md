@@ -6,8 +6,9 @@
 2. [Jenkins](#2-jenkins)  
    - [2.1 Introduction to Jenkins](#21-introduction-to-jenkins)  
    - [2.2 Installation Jenkins on Windows](#22-installation-of-jenkins-on-windows)  
-   - [2.3 Installation Jenkins on Linux](#23-installation-of-jenkins-on-linux)  
+   - [2.3 Installation Jenkins on Linux]
    - [2.4 Setup and Access Jenkins](#24-setup-and-access-jenkins)  
    - [2.5 Build Freestyle Project](#25-build-freestyle-project)  
    - [2.6 CI/CD Concept](#26-cicd-concept)  
    - [2.7 Jenkins + Git + Maven + Tomcat Integration](#27-jenkins--git--maven--tomcat-integration)
+   - [2.8 Jenkins Build Triggers]
