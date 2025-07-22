@@ -12,3 +12,4 @@
    - [2.6 CI/CD Concept](#26-cicd-concept)  
    - [2.7 Jenkins + Git + Maven + Tomcat Integration](#27-jenkins--git--maven--tomcat-integration)
    - [2.8 Jenkins Build Triggers]
+   - [2.9 Jenkins Pipeline]
