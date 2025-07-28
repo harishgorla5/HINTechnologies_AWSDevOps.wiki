@@ -13,3 +13,4 @@
    - [2.7 Jenkins + Git + Maven + Tomcat Integration](#27-jenkins--git--maven--tomcat-integration)
    - [2.8 Jenkins Build Triggers]
    - [2.9 Jenkins Pipeline]
+   - [2.10 Jenkins Security and Plugin Installation]
