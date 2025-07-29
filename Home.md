@@ -14,4 +14,4 @@
    - [2.8 Jenkins Build Triggers]
    - [2.9 Jenkins Pipeline]
    - [2.10 Jenkins Security and Manage Jenkins]
-3. [SonarQube](#3-SonarQube) 
+3. [SonarQube](#3-(https://github.com/harishgorla5/HINTechnologies_AWSDevOps/wiki/3.-SonarQube)) 
