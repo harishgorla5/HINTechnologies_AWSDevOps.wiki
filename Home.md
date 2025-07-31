@@ -15,4 +15,5 @@
    - [2.9 Jenkins Pipeline]
    - [2.10 Jenkins Security and Manage Jenkins]
 3. [SonarQube](https://github.com/harishgorla5/HINTechnologies_AWSDevOps/wiki/3.-SonarQube)
+   - [SonarQube Instalaltion](https://github.com/harishgorla5/HINTechnologies_AWSDevOps/wiki/3.1-SonarQube-Installation)
 
