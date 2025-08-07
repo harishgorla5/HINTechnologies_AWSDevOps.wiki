@@ -20,4 +20,4 @@
    - [3.3 SonarQube Integration with Jenkins](https://github.com/harishgorla5/HINTechnologies_AWSDevOps/wiki/3.2-SonarQube-Integration-with-Jenkins)
 
 4. [Docker](https://github.com/harishgorla5/HINTechnologies_AWSDevOps/wiki/4.Docker)
-   -[4.1 Docker Installation] (https://github.com/harishgorla5/HINTechnologies_AWSDevOps/wiki/4.1-Docker-Installation)
+   - [4.1 Docker Installation](https://github.com/harishgorla5/HINTechnologies_AWSDevOps/wiki/4.1-Docker-Installation)
