@@ -1,5 +1,4 @@
-# DevOps Lab: Jenkins + Tomcat + CI/CD Setup
-
+# DevOps Lab: 
 ## Contents
 
 1. [Tomcat](#1-tomcat)
