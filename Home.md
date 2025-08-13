@@ -2,6 +2,8 @@
 ## Contents
 
 1. [prerequisites](#)
+   - [1.0 SDLC](https://github.com/harishgorla5/HINTechnologies_AWSDevOps/wiki/1.0-What-is-SDLC)
+   - [1.1 What is DevOps](https://github.com/harishgorla5/HINTechnologies_AWSDevOps/wiki/1.1-What-is-DevOps)
 2. [Jenkins](#2-jenkins)  
    - [2.1 Introduction to Jenkins](#21-introduction-to-jenkins)  
    - [2.2 Installation Jenkins on Windows](#22-installation-of-jenkins-on-windows)  
