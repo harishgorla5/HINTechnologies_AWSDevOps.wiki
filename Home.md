@@ -1,4 +1,4 @@
-# DevOps Lab: 
+# DevOps Lab's: 
 ## Contents
 
 1. [prerequisites](#)
