@@ -26,7 +26,7 @@
    - [4.2 Docker-Commands](https://github.com/harishgorla5/HINTechnologies_AWSDevOps/wiki/4.2-Docker-Commands)
    - [4.3 Docker Images and Containers]()
    - [4.4 Docker Volumes](https://github.com/harishgorla5/HINTechnologies_AWSDevOps/wiki/4.4--Docker-Volumes)
-   - [4.5 Docker Networks]()
+   - [4.5 Docker Networks](https://github.com/harishgorla5/HINTechnologies_AWSDevOps/wiki/4.5-DockerNetworking)
    - [4.6 Dockerfile: Building Custom Images]()
    - [4.7 Docker Compose]()
    - [4.8 Docker Registries and Docker Hub]()
