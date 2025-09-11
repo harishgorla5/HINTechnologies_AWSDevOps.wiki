@@ -30,7 +30,7 @@
    - [4.6 Dockerfile: Building Custom Images]()
    - [4.7 Docker Compose](https://github.com/harishgorla5/HINTechnologies_AWSDevOps/wiki/4.7-Docker-Compose)
    - [4.8 Docker Registries and Docker Hub](https://github.com/harishgorla5/HINTechnologies_AWSDevOps/wiki/4.8-Docker-Registries-and-Docker-Hub)
-   - [4.9 Docker Compose Advanced Topics]()
+   - [4.9 Docker Compose Advanced Topics](https://github.com/harishgorla5/HINTechnologies_AWSDevOps/wiki/4.9-Docker-Compose-Advanced-Topics)
    - [4.10 Docker Swarm]()
    - [4.11 Docker Security]()
    - [4.12 Docker Performance Optimization]()
